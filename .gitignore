@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary / archive downloads
+*.zip
+*.log
+.DS_Store
+
+# Regenerated processed outputs (rebuilt automatically from data/original_dataset/)
+data/processed/*.csv
+data/processed/*.json
